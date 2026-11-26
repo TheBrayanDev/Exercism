@@ -20,6 +20,8 @@ Each language has its own directory, and every exercise lives in its own folder 
 
 ## Running the Tests
 
+For C++, see [Building and testing C++ exercises with CMake](solutions/cpp/README.md) for Windows setup, terminal commands, VS Code instructions, and troubleshooting.
+
 Exercises can be tested locally with the Exercism CLI. From inside an exercise directory:
 
 ```bash
