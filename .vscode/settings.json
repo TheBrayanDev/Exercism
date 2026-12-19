@@ -1,0 +1,4 @@
+{
+    "cmake.sourceDirectory": "${workspaceFolder}/solutions/cpp/allergies",
+    "cmake.buildDirectory": "${workspaceFolder}/solutions/cpp/allergies/build"
+}
